@@ -12,3 +12,6 @@ Desktop.ini
 # Journaux et fichiers temporaires
 *.log
 *.tmp
+
+# Secrets et configuration locale
+.env
