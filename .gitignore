@@ -1,0 +1,14 @@
+# Fichiers temporaires et système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Éditeurs et environnements
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
